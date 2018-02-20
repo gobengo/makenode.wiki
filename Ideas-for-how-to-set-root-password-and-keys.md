@@ -23,3 +23,4 @@ At build:
 At any point
 * `pon-node-installer installer-user disable` - Hide or remove the 'installer' user
 * `pon-node-installer installer-user enable` - Add or enable the 'installer' user
+* peoplesopen-dash UI can be used to change passwords or pubkeys
