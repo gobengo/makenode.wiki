@@ -10,7 +10,10 @@ Principles
 * Random root password
 * root can't be brute forced
     * No remote login as root
-* create an installer user with reasonable permissions, and make it easy to deactivate that user after installation. users should use this
+* users
+    * admin - ideally created with maintainer's public key, has sudo
+    * installer - end-users or automation scripts should login with this at the beginning, and then disable the user once they're done.
+    * sudomesh-maintainer - for when sudomesh folks want to be able to ssh in and upgrade stuff. 'admin' user can still limit sudomesh-maintainers permissions
 
 At build:
 * root password can be provided
