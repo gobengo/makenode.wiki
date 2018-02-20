@@ -16,9 +16,7 @@ Principles
     * sudomesh-maintainer - for when sudomesh folks want to be able to ssh in and upgrade stuff. 'admin' user can still limit sudomesh-maintainers permissions
 
 At build:
-* root password can be provided
-* root authorized_keys can be provided
-* installer user is provisioned with random/provided password and/or authorized_keys
+* {admin, root, installer} {authorized_keys, password} can be provided
 
 At any point
 * `pon-node-installer installer-user disable` - Hide or remove the 'installer' user
