@@ -17,6 +17,7 @@ Principles
 
 At build:
 * {admin, root, installer} {authorized_keys, password} can be provided
+* The pattern we encourage is to provide a keypair or one-time-password for the installer user, then ssh in to configure, then disable the installer user. Future access through admin user.
 
 At any point
 * `pon-node-installer installer-user disable` - Hide or remove the 'installer' user
